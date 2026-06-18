@@ -1,0 +1,734 @@
+/* ===================================================
+   STYLE UMUM WEBSITE
+   Mengatur tampilan dasar seluruh halaman
+=================================================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f5;
+    color: #333;
+    padding-top: 85px; /* Agar isi tidak tertutup navbar */
+}
+
+
+/* ===================================================
+   NAVBAR
+   Mengatur warna dan tampilan navbar
+=================================================== */
+.custom-navbar {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    padding: 10px 0;
+}
+
+/* Ukuran logo */
+.logo-dayah {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+}
+
+/* Tulisan logo */
+.navbar-brand {
+    color: white !important;
+    line-height: 1.2;
+}
+
+.navbar-brand small {
+    font-size: 11px;
+}
+
+.navbar-brand strong {
+    font-size: 14px;
+}
+
+/* Menu navbar */
+.navbar-nav .nav-link {
+    color: white !important;
+    margin-left: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Efek saat disentuh */
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* ===================================================
+   HERO SECTION
+   Bagian pembuka halaman
+=================================================== */
+.hero {
+    background-color: white;
+    padding: 50px 0;
+}
+
+/* Judul utama */
+.hero h1 {
+    color: #184f2b;
+    font-weight: bold;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+/* Paragraf hero */
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Tombol Mulai Jelajahi */
+.btn-jelajah {
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Efek hover tombol */
+.btn-jelajah:hover {
+    transform: translateY(-3px);
+}
+
+/* Gambar hero */
+.hero-image {
+    border-radius: 20px;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+/* =====================================
+   HERO FULL SCREEN
+===================================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* penuh 1 layar */
+    overflow: hidden;
+}
+
+/* Foto */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* foto memenuhi layar */
+}
+
+/* Lapisan gelap */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Konten tulisan */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    color: white;
+
+    z-index: 2;
+}
+
+/* Judul */
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Deskripsi */
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Tombol */
+.hero-content .btn {
+    border-radius: 30px;
+    padding: 12px 30px;
+}
+
+
+
+/* ===================================================
+   CARD INFORMASI
+   Card Tentang, Visi, Program, dll
+=================================================== */
+.info-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Efek saat card disentuh */
+.info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Isi card */
+.info-card .card-body {
+    text-align: center;
+    padding: 35px 25px;
+}
+
+/* Ikon card */
+.icon-card {
+    font-size: 45px;
+    color: #0d6b32;
+    margin-bottom: 15px;
+}
+
+/* Judul card */
+.info-card h5 {
+    font-weight: bold;
+    color: #184f2b;
+    margin-bottom: 15px;
+}
+
+/* Isi card */
+.info-card p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Tombol Selengkapnya */
+.info-card .btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+
+/* ===================================================
+   GALERI
+=================================================== */
+
+/* Judul galeri */
+#galeri h2 {
+    color: #184f2b;
+    font-weight: bold;
+}
+
+/* Gambar galeri */
+.galeri-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Efek hover galeri */
+.galeri-img:hover {
+    transform: scale(1.04);
+}
+
+
+/* ===================================================
+   FOOTER
+=================================================== */
+.footer {
+    background: white;
+    border-top: 3px solid #0d6b32;
+    padding-top: 40px;
+}
+
+/* Ikon footer */
+.footer-icon {
+    font-size: 28px;
+    color: #0d6b32;
+    margin-bottom: 12px;
+}
+
+/* Judul footer */
+.footer h6 {
+    font-weight: bold;
+    color: #184f2b;
+}
+
+/* Isi footer */
+.footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Copyright */
+.copyright {
+    margin-top: 30px;
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+
+/* ===================================================
+   RESPONSIVE TABLET
+=================================================== */
+@media (max-width: 992px) {
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .navbar-nav {
+        margin-top: 15px;
+    }
+}
+
+
+/* ===================================================
+   RESPONSIVE HANDPHONE
+=================================================== */
+@media (max-width: 576px) {
+
+    body {
+        padding-top: 75px;
+    }
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .logo-dayah {
+        width: 45px;
+        height: 45px;
+    }
+
+    .navbar-brand small {
+        font-size: 9px;
+    }
+
+    .navbar-brand strong {
+        font-size: 12px;
+    }
+
+    .icon-card {
+        font-size: 38px;
+    }
+
+    .galeri-img {
+        height: 150px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer .col-md-2,
+    .footer .col-md-3 {
+        margin-bottom: 20px;
+    }
+}
+
+/* ==========================================
+   PENGUNCI SCROLL SAAT WEBSITE DIBUKA
+========================================== */
+
+/* Ketika body memiliki class locked,
+   pengguna tidak bisa scroll */
+body.locked {
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* Efek transisi ketika kunci dibuka */
+body {
+    transition: overflow 0.3s ease;
+}
+
+/* =====================================
+   HEADER HALAMAN
+===================================== */
+.page-header {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    padding: 120px 0 60px;
+}
+
+/* Breadcrumb */
+.page-header .breadcrumb a {
+    color: white;
+    text-decoration: none;
+}
+
+.page-header .breadcrumb-item.active {
+    color: #dcdcdc;
+}
+
+/* =====================================
+   HALAMAN TENTANG DAYAH
+===================================== */
+
+/* Gambar Tentang */
+.tentang-image {
+    border-radius: 20px;
+    width: 200%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Card tujuan */
+.tujuan-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+/* Efek hover */
+.tujuan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Ikon tujuan */
+.tujuan-icon {
+    font-size: 45px;
+    color: #0d6b32;
+}
+
+/* =====================================
+   TOMBOL KEMBALI
+===================================== */
+.btn-lg {
+    border-radius: 30px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+.footer {
+    background-color: white;
+    border-top: 3px solid #0d6b32;
+    padding-top: 40px;
+}
+
+.footer-icon {
+    font-size: 30px;
+    color: #0d6b32;
+    margin-bottom: 10px;
+}
+
+.footer h6 {
+    font-weight: bold;
+    color: #184f2b;
+}
+
+.footer p {
+    color: #666;
+    font-size: 14px;
+}
+
+.copyright {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* Header halaman */
+.page-header {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    padding: 120px 0 60px;
+}
+
+.page-header .breadcrumb a {
+    color: white;
+    text-decoration: none;
+}
+
+.page-header .breadcrumb-item.active {
+    color: #dcdcdc;
+}
+
+/* =====================================
+   HALAMAN VISI & MISI
+===================================== */
+
+/* Gambar */
+.visi-image {
+    border-radius: 20px;
+}
+
+/* Card */
+.visi-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Efek hover */
+.visi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Ikon Visi dan Misi */
+.visi-icon {
+    font-size: 35px;
+    color: #0d6b32;
+}
+
+/* Daftar misi */
+.misi-item {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* Kutipan */
+.quote-icon {
+    font-size: 50px;
+    color: #0d6b32;
+}
+
+/* Tombol kembali */
+.btn-lg {
+    border-radius: 30px;
+}
+
+/* Footer */
+.footer {
+    background-color: white;
+    border-top: 3px solid #0d6b32;
+    padding-top: 40px;
+}
+
+.footer-icon {
+    font-size: 30px;
+    color: #0d6b32;
+    margin-bottom: 10px;
+}
+
+.footer h6 {
+    font-weight: bold;
+    color: #184f2b;
+}
+
+.footer p {
+    color: #666;
+    font-size: 14px;
+}
+
+.copyright {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* Header halaman */
+.page-header {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    padding: 120px 0 60px;
+}
+
+.page-header .breadcrumb a {
+    color: white;
+    text-decoration: none;
+}
+
+.page-header .breadcrumb-item.active {
+    color: #dcdcdc;
+}
+
+/* =====================================
+   HALAMAN PROGRAM
+===================================== */
+
+/* Gambar */
+.program-image {
+    border-radius: 50px;
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Card Program */
+.program-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Efek hover */
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Ikon Program */
+.program-icon {
+    font-size: 45px;
+    color: #0d6b32;
+}
+
+/* Header halaman */
+.page-header {
+    background: linear-gradient(to right, #0a5b2a, #0d6b32);
+    color: white;
+    padding: 120px 0 60px;
+}
+
+.page-header .breadcrumb a {
+    color: white;
+    text-decoration: none;
+}
+
+.page-header .breadcrumb-item.active {
+    color: #dcdcdc;
+}
+
+/* =====================================
+   HALAMAN KEGIATAN
+===================================== */
+
+/* =====================================
+   FOTO HALAMAN KEGIATAN
+===================================== */
+
+.kegiatan-image {
+    width: 100%;         
+    height: 400px;       
+    object-fit: cover;    
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Kegiatan */
+.kegiatan-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Efek hover */
+.kegiatan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Ikon */
+.kegiatan-icon {
+    font-size: 45px;
+    color: #0d6b32;
+}
+
+/* =====================================
+   HALAMAN KEUNGGULAN
+===================================== */
+
+/* Gambar */
+.keunggulan-image {
+    border-radius: 150px;
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Card Keunggulan */
+.keunggulan-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Efek hover */
+.keunggulan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Ikon */
+.keunggulan-icon {
+    font-size: 45px;
+    color: #0d6b32;
+}
+
+/* =====================================
+   HALAMAN GALERI
+===================================== */
+
+/* Container gambar */
+.galeri-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* Gambar galeri */
+.galeri-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* Overlay */
+.galeri-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(13, 107, 50, 0.8);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: 0.4s;
+
+    text-align: center;
+    padding: 15px;
+}
+
+/* Efek hover */
+.galeri-item:hover .galeri-overlay {
+    opacity: 1;
+}
+
+.galeri-item:hover .galeri-img {
+    transform: scale(1.1);
+}
+
